@@ -3,6 +3,8 @@ import dotenv from "dotenv";
 import cors from "cors";
 import connectDB from "./db/index.js";
 import authRoutes from "./routes/auth.js";
+import categoryRoutes from "./routes/categories.js";
+import todoRoutes from "./routes/todos.js";
 
 dotenv.config();
 
@@ -19,6 +21,8 @@ app.use(express.json());
 
 // Auth Routes
 app.use("/api/auth", authRoutes);
+app.use("/api/categories", categoryRoutes);
+app.use("/api/todos", todoRoutes);
 
 app.get("/", (req, res) => {
   res.send("API is running...");
