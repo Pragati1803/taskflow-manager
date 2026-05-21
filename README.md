@@ -12,13 +12,9 @@ A modern MERN stack task management application with JWT authentication, categor
 
 ## 🚀 Quick Start (Local Development)
 
-### 1. Clone the repo
-```bash
-git clone https://github.com/SagarSuryakantWaghmare/taskflow.git
-cd taskflow
-```
 
-### 2. Setup Backend
+
+### 1. Setup Backend
 
 ```bash
 cd server
