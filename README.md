@@ -122,14 +122,3 @@ Frontend runs at: `http://localhost:5173`
 | DELETE | `/api/categories/:id` | Delete category (protected) |
 
 ---
-
-## Bugs Fixed
-
-1. **CORS misconfiguration** — `origin: '*'` with `credentials: true` is invalid; replaced with proper origin whitelist
-2. **Wrong entry point in server/vercel.json** — pointed to `index.js` instead of `src/index.js`
-3. **Categories route auth crash** — imported `auth` as default but middleware only exports named `protect`
-4. **Todo model too strict** — `description` was required with minlength 10; made optional
-5. **dueDate validator** — blocked editing existing tasks with past due dates; removed strict validator
-6. **Missing `start` script** — `npm start` didn't work for production deployment
-7. **No health check route** — added `GET /health` for Render uptime monitoring
-8. **Personal branding removed** — removed "Made by Sagar" from footer, cleaned about/privacy/terms pages
